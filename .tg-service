@@ -1,0 +1,2 @@
+# Keeps the yt2mp3 bot running (does nothing if it already runs)
+./run.sh

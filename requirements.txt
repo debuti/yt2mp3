@@ -1,0 +1,6 @@
+yt-dlp[default]>=2026.11
+yt-dlp-ejs
+python-telegram-bot[job-queue]>=22
+dropbox>=12
+requests
+cryptography
